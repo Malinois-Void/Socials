@@ -2,8 +2,8 @@
    The HTML is the frame. This file loads the profile data and paints each tab. */
 const DATA_URL = new URL('../../data/site.json', import.meta.url);
 const pages = [
-  { id: 'links', label: 'Connect with me' },
   { id: 'about', label: 'About me' },
+  { id: 'links', label: 'Connect with me' },
   { id: 'costumes', label: 'Recognize me' }
 ];
 const app = document.getElementById('app');

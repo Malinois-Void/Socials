@@ -8,27 +8,27 @@
   "links": [
     {
       "label": "TikTok",
-      "url": "https://www.tiktok.com/@malinois_void",
+      "url": "https://tiktok.com",
       "note": "Short videos & clips",
-      "mark": "♪"
+      "mark": "\u266A\uFE0E"
     },
     {
       "label": "Instagram",
-      "url": "https://www.instagram.com/malinois_void",
+      "url": "https://instagram.com",
       "note": "Photos, updates & convention moments",
-      "mark": "◎"
+      "mark": "\u25CE\uFE0E"
     },
     {
       "label": "YouTube",
-      "url": "https://youtube.com/@malinois_void",
+      "url": "https://youtube.com",
       "note": "Videos and longer-form content",
-      "mark": "▶"
+      "mark": "\u25B6\uFE0E"
     },
     {
       "label": "Twitch",
-      "url": "https://www.twitch.tv/malinois_void",
+      "url": "https://twitch.tv",
       "note": "Streams and live hangouts",
-      "mark": "▣"
+      "mark": "\u25A3\uFE0E"
     }
   ],
   "about": [

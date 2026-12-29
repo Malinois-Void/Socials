@@ -112,7 +112,12 @@
   border-radius: 50%;
   color: var(--accent);
   background: var(--soft);
-  font-size: 1.55rem;
+  font-family: "bootstrap-icons", sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 1.35rem;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
 }
 
 .social-copy {

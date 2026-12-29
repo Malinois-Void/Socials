@@ -10,25 +10,25 @@
       "label": "TikTok",
       "url": "https://tiktok.com",
       "note": "Short videos & clips",
-      "mark": "\u266A\uFE0E"
+      "mark": "\uF6CC"
     },
     {
       "label": "Instagram",
       "url": "https://instagram.com",
       "note": "Photos, updates & convention moments",
-      "mark": "\u25CE\uFE0E"
+      "mark": "\uF437"
     },
     {
       "label": "YouTube",
       "url": "https://youtube.com",
       "note": "Videos and longer-form content",
-      "mark": "\u25B6\uFE0E"
+      "mark": "\uF62B"
     },
     {
       "label": "Twitch",
       "url": "https://twitch.tv",
       "note": "Streams and live hangouts",
-      "mark": "\u25A3\uFE0E"
+      "mark": "\uF5EE"
     }
   ],
   "about": [

@@ -21,4 +21,6 @@ Edit `data/site.json` to change the profile, add or remove social links, update 
 
 Because the app loads JSON with `fetch`, serve the folder through a local web server rather than opening `index.html` directly. For example: `python -m http.server 8000`.
 
+---
+
 © 2026 Malinois-Void

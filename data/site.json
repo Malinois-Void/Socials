@@ -1,0 +1,57 @@
+{
+  "profile": {
+    "name": "Malinois_Void",
+    "tagline": "Void the malinois x alligator",
+    "avatar": "photos/pfp.jpg",
+    "referenceImage": "photos/void-character-reference.jpg"
+  },
+  "links": [
+    {
+      "label": "TikTok",
+      "url": "https://www.tiktok.com/@malinois_void",
+      "note": "Short videos & clips",
+      "mark": "♪"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/malinois_void",
+      "note": "Photos, updates & convention moments",
+      "mark": "◎"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://youtube.com/@malinois_void",
+      "note": "Videos and longer-form content",
+      "mark": "▶"
+    },
+    {
+      "label": "Twitch",
+      "url": "https://www.twitch.tv/malinois_void",
+      "note": "Streams and live hangouts",
+      "mark": "▣"
+    }
+  ],
+  "about": [
+    "Hey, I'm Void. A blend of Belgian Malinois and Alligator — mostly fur, with just a hint of scales.",
+    "Trained with a military K9 background, I've got the focus, loyalty, and protective instincts of a working dog—just paired with an alligator's love for stealth and lounging.",
+    "I tend to stay in the shadows, being pretty quiet and observant at first. It takes a minute to charge my social battery, but once I warm up to people and get comfortable, that high-energy hybrid drive really kicks in.",
+    "Happy to make new friends, so feel free to say hi! 👋",
+    "I always say yes to pictures and hugs"
+  ],
+  "costumes": [
+    {
+      "type": "Fursuit",
+      "title": "Void",
+      "src": "",
+      "details": "Malinois x Alligator",
+      "description": "My main suit (WIP)"
+    },
+    {
+      "type": "Fursuit",
+      "title": "Fenrir",
+      "src": "",
+      "details": "Wolf",
+      "description": "Partial second suit"
+    }
+  ]
+}

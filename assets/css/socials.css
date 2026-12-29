@@ -1,0 +1,597 @@
+/* ==========================================================
+   MALINOIS_VOID · SOCIALS
+   Profile, social links, about page and costume gallery.
+   ========================================================== */
+
+/* Profile banner */
+
+.profile-banner {
+  width: 100%;
+  max-width: var(--content);
+  margin: .7rem auto 0;
+  padding: 0 .85rem;
+}
+
+.profile-inner {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: .45rem .15rem .65rem;
+}
+
+.profile-avatar {
+  width: 76px;
+  height: 76px;
+  flex: 0 0 76px;
+  overflow: hidden;
+  border: 2px solid var(--accent);
+  border-radius: 50% 46% 52% 48%;
+  box-shadow: 0 0 18px var(--accent-soft);
+  background: var(--panel-2);
+  display: grid;
+  place-items: center;
+  color: var(--silver);
+  font: 2rem var(--hand);
+}
+
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-identity h1 {
+  margin: 0;
+  color: var(--silver);
+  font: clamp(1.8rem, 5vw, 2.7rem)/1.05 var(--hand);
+  overflow-wrap: anywhere;
+}
+
+.banner-sub {
+  margin: .25rem 0 0;
+  color: var(--muted);
+}
+
+/* Page headings */
+
+.page-heading {
+  margin: 0 0 1.15rem;
+}
+
+.page-heading .section-title {
+  margin-bottom: .45rem;
+}
+
+.page-intro {
+  max-width: 68ch;
+  margin: .45rem 0 0;
+  color: var(--muted);
+}
+
+/* Social links */
+
+.social-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .85rem;
+}
+
+.social-card {
+  display: flex;
+  align-items: center;
+  gap: .9rem;
+  min-width: 0;
+  padding: 1rem 1.1rem;
+  color: var(--text);
+  text-decoration: none;
+  background: var(--panel);
+  border: 2px solid var(--line);
+  border-radius: var(--wobble-a);
+  box-shadow: 3px 4px 0 rgba(0,0,0,.35);
+  transition: transform .16s, border-color .16s, box-shadow .16s;
+}
+
+.social-card:nth-child(even) {
+  border-radius: var(--wobble-b);
+}
+
+.social-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  box-shadow: 0 0 16px var(--accent-soft), 3px 5px 0 rgba(0,0,0,.35);
+  text-shadow: none;
+}
+
+.social-mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--accent);
+  background: var(--soft);
+  font-size: 1.55rem;
+}
+
+.social-copy {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  gap: .1rem;
+}
+
+.social-copy strong {
+  color: var(--silver);
+  font: 1.35rem/1.1 var(--hand);
+}
+
+.social-copy small {
+  color: var(--muted);
+  font-size: .88rem;
+}
+
+.social-arrow {
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
+/* About page */
+
+.about-card {
+  max-width: 900px;
+  padding: 1.2rem 1.35rem 1.35rem;
+}
+
+.about-card .prose {
+  max-width: 76ch;
+}
+
+.about-card .prose p {
+  margin: .55rem 0;
+}
+
+.about-card .chips {
+  justify-content: flex-start;
+  margin-top: 1.15rem;
+}
+
+/* Costume and fursuit gallery */
+
+.subsection-title {
+  margin: .3rem 0 .8rem;
+  color: var(--silver);
+  font: 1.5rem/1.15 var(--hand);
+}
+
+.costume-section + .costume-section {
+  margin-top: 1.5rem;
+}
+
+.costume-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr));
+  gap: 1rem;
+}
+
+.costume-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0;
+  text-align: left;
+  color: var(--text);
+  background: var(--panel);
+  border: 2px solid var(--line);
+  border-radius: var(--wobble-a);
+  box-shadow: 3px 4px 0 rgba(0,0,0,.35);
+  cursor: pointer;
+  transition: transform .16s, border-color .16s;
+}
+
+.costume-card:nth-child(3n+2) {
+  border-radius: var(--wobble-b);
+}
+
+.costume-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+}
+
+.costume-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 4.5;
+  object-fit: cover;
+}
+
+.placeholder {
+  display: grid;
+  place-items: center;
+  min-height: 160px;
+}
+
+.placeholder-symbol {
+  color: rgba(255,255,255,.7);
+  font-size: 3rem;
+  text-shadow: 0 0 18px rgba(255,255,255,.4);
+}
+
+.costume-copy {
+  display: flex;
+  flex-direction: column;
+  gap: .22rem;
+  padding: .85rem 1rem 1rem;
+}
+
+.costume-copy strong {
+  color: var(--silver);
+  font: 1.5rem/1.1 var(--hand);
+}
+
+.costume-copy small {
+  color: var(--accent);
+}
+
+.costume-copy span {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+/* Image lightbox */
+
+#lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem;
+  overflow-y: auto;
+  padding: 1.25rem;
+  background: rgba(4,5,20,.94);
+  cursor: zoom-out;
+  text-align: center;
+}
+
+#lightbox.open {
+  display: flex;
+}
+
+#lightbox .lightbox-media {
+  max-width: min(90vw, 900px);
+  max-height: 70vh;
+  object-fit: contain;
+  border: 2px solid var(--line);
+  border-radius: var(--wobble-a);
+}
+
+#lightbox .placeholder {
+  width: min(420px, 85vw);
+  aspect-ratio: 4 / 5;
+}
+
+#lightbox strong {
+  color: var(--silver);
+  font: 1.7rem var(--hand);
+}
+
+#lightbox p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* ==========================================================
+   VOID THEME
+   Deep harbour blue, warm fur, cream markings and orange.
+   ========================================================== */
+
+:root {
+  --night: #062f4b;
+  --night-2: #073c5e;
+  --panel: rgba(8, 52, 78, .94);
+  --panel-2: rgba(16, 68, 91, .96);
+  --soft: rgba(4, 39, 61, .88);
+  --line: rgba(246, 224, 194, .36);
+  --text: #f7eee2;
+  --silver: #fff0d9;
+  --muted: #c9c4b5;
+  --accent: #f28a3c;
+  --accent-soft: rgba(242, 138, 60, .16);
+  --accent-glow: rgba(242, 138, 60, .48);
+  --danger: #ed765c;
+  --paw-mark: url('../img/void-paw.svg');
+}
+
+/* Background */
+
+body {
+  background:
+          radial-gradient(ellipse at 86% 9%, rgba(242,138,60,.13), transparent 30%),
+          radial-gradient(ellipse at 8% 78%, rgba(115,56,42,.22), transparent 35%),
+          linear-gradient(155deg, #06466f 0%, #063754 48%, #062b45 100%);
+}
+
+/* Decorative scale texture */
+
+body::after,
+html::before {
+  width: clamp(150px, 30vw, 390px);
+  height: min(48vh, 500px);
+  background: url('../img/void-scales.svg') left bottom / 180px 108px repeat;
+  opacity: .48;
+  mask-image: linear-gradient(to top, #000 0%, transparent 88%);
+}
+
+body::after {
+  left: 0;
+}
+
+html::before {
+  right: 0;
+  transform: scaleX(-1);
+}
+
+/* Navigation theme */
+
+.topbar {
+  background: rgba(3, 37, 59, .94);
+  border-bottom: 2px dashed rgba(255, 240, 217, .34);
+  box-shadow: 0 5px 22px rgba(0, 0, 0, .14);
+}
+
+.brand,
+.brand-sigil {
+  color: var(--silver);
+}
+
+.brand-sigil {
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  font-size: 0;
+  background: var(--paw-mark) center / contain no-repeat;
+  filter: drop-shadow(0 0 7px var(--accent-glow));
+}
+
+.section-nav a.active,
+.section-nav a:hover {
+  color: #fff8ed;
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: 0 0 13px var(--accent-soft);
+}
+
+.section-select select {
+  background: #073c5e;
+  border-color: rgba(255,240,217,.42);
+}
+
+/* Profile theme */
+
+.profile-banner {
+  position: relative;
+}
+
+.profile-inner {
+  position: relative;
+  padding: .8rem 1rem 1rem;
+  border: 1px solid rgba(255,240,217,.22);
+  border-top: 0;
+  border-radius: 0 0 22px 8px;
+  background: linear-gradient(110deg, rgba(5,44,68,.76), rgba(11,70,99,.48));
+  box-shadow: 0 12px 30px rgba(0,0,0,.12);
+}
+
+.profile-avatar {
+  border: 3px solid var(--silver);
+  outline: 3px solid rgba(242,138,60,.78);
+  outline-offset: 3px;
+  box-shadow: 0 0 20px var(--accent-soft);
+  background: #73382a;
+}
+
+.profile-identity h1 {
+  color: var(--silver);
+  text-shadow: 2px 3px 0 rgba(61,39,35,.7), 0 0 18px rgba(242,138,60,.18);
+}
+
+.banner-sub {
+  color: #e4c9ad;
+}
+
+/* Headings */
+
+h2.section-title,
+.subsection-title,
+.about-card h3 {
+  color: var(--silver);
+  text-shadow: 2px 2px 0 rgba(61,39,35,.62);
+}
+
+h2.section-title::after {
+  background: linear-gradient(90deg, var(--accent), rgba(242,138,60,0));
+  opacity: .8;
+}
+
+.page-intro {
+  color: #d3c9b9;
+}
+
+/* Cards */
+
+.social-card,
+.costume-card,
+.about-card,
+.card {
+  background: linear-gradient(145deg, rgba(13,66,92,.97), rgba(7,48,73,.97));
+  border-color: rgba(255,240,217,.28);
+  box-shadow: 3px 4px 0 rgba(35,21,19,.34), inset 0 1px rgba(255,255,255,.035);
+}
+
+.social-card:hover,
+.costume-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 0 18px var(--accent-soft), 3px 5px 0 rgba(35,21,19,.34);
+}
+
+.social-mark {
+  color: var(--accent);
+  border-color: rgba(242,138,60,.52);
+  background: rgba(61,39,35,.48);
+  box-shadow: inset 0 0 12px rgba(242,138,60,.07);
+}
+
+.social-copy strong,
+.costume-copy strong {
+  color: var(--silver);
+}
+
+.social-copy small,
+.costume-copy span {
+  color: #d0c4b4;
+}
+
+.social-arrow,
+.costume-copy small {
+  color: #ffad68;
+}
+
+/* Chips */
+
+.chip {
+  color: var(--silver);
+  background: rgba(61,39,35,.48);
+  border-color: rgba(242,138,60,.4);
+}
+
+a.chip {
+  color: #ffd1a6;
+}
+
+a.chip:hover {
+  border-color: var(--accent);
+  color: #fff7ec;
+}
+
+/* Lightbox theme */
+
+#lightbox {
+  background: rgba(2,25,40,.96);
+}
+
+#lightbox .lightbox-media {
+  border-color: rgba(255,240,217,.5);
+  box-shadow: 0 0 28px rgba(242,138,60,.12);
+}
+
+#lightbox strong {
+  color: var(--silver);
+}
+
+#lightbox p {
+  color: #d8caba;
+}
+
+/* Character reference image */
+
+.character-reference {
+  margin: 1.4rem 0 0;
+  padding: .75rem;
+  border: 1px solid rgba(255,240,217,.3);
+  border-radius: var(--wobble-b);
+  background: rgba(3,35,55,.52);
+}
+
+.character-reference img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px 15px 9px 13px;
+}
+
+.character-reference figcaption {
+  margin-top: .55rem;
+  color: #e5c7a8;
+  font-size: .85rem;
+  text-align: center;
+}
+
+/* Footer */
+
+.site-footer {
+  border-top-color: rgba(255,240,217,.28);
+  background: rgba(3,31,49,.55);
+}
+
+.site-footer a {
+  color: #ffad68;
+}
+
+/* ==========================================================
+   RESPONSIVE LAYOUT
+   ========================================================== */
+
+@media (min-width: 721px) {
+  .profile-banner {
+    padding: 0 1.2rem;
+  }
+
+  .profile-inner {
+    gap: 1.2rem;
+  }
+
+  .profile-avatar {
+    width: 88px;
+    height: 88px;
+    flex-basis: 88px;
+  }
+
+  .social-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+}
+
+@media (min-width: 1100px) {
+  .profile-banner {
+    padding: 0 1.5rem;
+  }
+
+  .profile-inner {
+    padding: .5rem .2rem .8rem;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 520px) {
+  body::after,
+  html::before {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social-card,
+  .costume-card {
+    transition: none;
+  }
+}
+
+/* Print */
+
+@media print {
+  body {
+    background: #fff;
+    color: #222;
+  }
+
+  body::after,
+  html::before {
+    display: none;
+  }
+}
